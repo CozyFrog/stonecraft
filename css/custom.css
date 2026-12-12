@@ -3951,7 +3951,6 @@ textarea.form-control-lg {
 }
 
 .navbar-collapse {
-  flex-grow: 1;
   flex-basis: 100%;
   align-items: center;
 }
